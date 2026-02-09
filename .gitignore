@@ -1,0 +1,20 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio cache
+.vs/
+
+# User-specific files
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Publish output
+/publish/
+/out/
+
+# ASP.NET secrets
+appsettings.Development.json

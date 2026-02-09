@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\MyPortifolo\\MiniBankingSystem\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{98683CBF-4408-42CE-8BE8-102781784E67}|MiniBankingSystem.WebApi\\MiniBankingSystem.WebApi.csproj|d:\\myportifolo\\minibankingsystem\\minibankingsystem.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{98683CBF-4408-42CE-8BE8-102781784E67}|MiniBankingSystem.WebApi\\MiniBankingSystem.WebApi.csproj|solutionrelative:minibankingsystem.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{0EEAF38B-B40F-40AD-A563-78EB761528A6}|MiniBankingSystem.Domain\\MiniBankingSystem.Domain.csproj|d:\\myportifolo\\minibankingsystem\\minibankingsystem.domain\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0EEAF38B-B40F-40AD-A563-78EB761528A6}|MiniBankingSystem.Domain\\MiniBankingSystem.Domain.csproj|solutionrelative:minibankingsystem.domain\\interfaces\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -57,10 +61,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{9C836DE0-4774-45E0-8417-9E327855ED38}|MiniBankingSystem.Infrastructure\\MiniBankingSystem.Infrastructure.csproj|d:\\myportifolo\\minibankingsystem\\minibankingsystem.infrastructure\\identity\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9C836DE0-4774-45E0-8417-9E327855ED38}|MiniBankingSystem.Infrastructure\\MiniBankingSystem.Infrastructure.csproj|solutionrelative:minibankingsystem.infrastructure\\identity\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{98683CBF-4408-42CE-8BE8-102781784E67}|MiniBankingSystem.WebApi\\MiniBankingSystem.WebApi.csproj|d:\\myportifolo\\minibankingsystem\\minibankingsystem.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{98683CBF-4408-42CE-8BE8-102781784E67}|MiniBankingSystem.WebApi\\MiniBankingSystem.WebApi.csproj|solutionrelative:minibankingsystem.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9C836DE0-4774-45E0-8417-9E327855ED38}|MiniBankingSystem.Infrastructure\\MiniBankingSystem.Infrastructure.csproj|d:\\myportifolo\\minibankingsystem\\minibankingsystem.infrastructure\\persistence\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -194,20 +194,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "MiniBankingSystem.Application.csproj",
-              "DocumentMoniker": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.Application\\MiniBankingSystem.Application.csproj",
-              "RelativeDocumentMoniker": "MiniBankingSystem.Application\\MiniBankingSystem.Application.csproj",
-              "ToolTip": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.Application\\MiniBankingSystem.Application.csproj",
-              "RelativeToolTip": "MiniBankingSystem.Application\\MiniBankingSystem.Application.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA7AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-01-30T12:39:34.746Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "RoleSeeder.cs",
               "DocumentMoniker": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.Infrastructure\\Identity\\RoleSeeder.cs",
               "RelativeDocumentMoniker": "MiniBankingSystem.Infrastructure\\Identity\\RoleSeeder.cs",
@@ -215,12 +202,11 @@
               "RelativeToolTip": "MiniBankingSystem.Infrastructure\\Identity\\RoleSeeder.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAAABUAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T12:52:26.452Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-02T12:52:26.452Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "TransactionService.cs",
               "DocumentMoniker": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.Infrastructure\\Services\\TransactionService.cs",
               "RelativeDocumentMoniker": "MiniBankingSystem.Infrastructure\\Services\\TransactionService.cs",
@@ -228,12 +214,11 @@
               "RelativeToolTip": "MiniBankingSystem.Infrastructure\\Services\\TransactionService.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T09:01:11.321Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-02T09:01:11.321Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "DependencyInjection.cs",
               "DocumentMoniker": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.Infrastructure\\DependencyInjection.cs",
               "RelativeDocumentMoniker": "MiniBankingSystem.Infrastructure\\DependencyInjection.cs",
@@ -245,7 +230,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "IAuditLogRepository.cs",
               "DocumentMoniker": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.Domain\\Interfaces\\IAuditLogRepository.cs",
               "RelativeDocumentMoniker": "MiniBankingSystem.Domain\\Interfaces\\IAuditLogRepository.cs",
@@ -253,12 +238,11 @@
               "RelativeToolTip": "MiniBankingSystem.Domain\\Interfaces\\IAuditLogRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T09:05:11.768Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-02T09:05:11.768Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "ICustomerRepository.cs",
               "DocumentMoniker": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.Domain\\Interfaces\\ICustomerRepository.cs",
               "RelativeDocumentMoniker": "MiniBankingSystem.Domain\\Interfaces\\ICustomerRepository.cs",
@@ -271,7 +255,32 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.WebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "MiniBankingSystem.WebApi\\appsettings.json",
+              "ToolTip": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.WebApi\\appsettings.json",
+              "RelativeToolTip": "MiniBankingSystem.WebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-30T13:06:10.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MiniBankingSystem.Application.csproj",
+              "DocumentMoniker": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.Application\\MiniBankingSystem.Application.csproj",
+              "RelativeDocumentMoniker": "MiniBankingSystem.Application\\MiniBankingSystem.Application.csproj",
+              "ToolTip": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.Application\\MiniBankingSystem.Application.csproj",
+              "RelativeToolTip": "MiniBankingSystem.Application\\MiniBankingSystem.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-30T12:39:34.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "LoginDto.cs",
               "DocumentMoniker": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.WebApi\\Models\\LoginDto.cs",
               "RelativeDocumentMoniker": "MiniBankingSystem.WebApi\\Models\\LoginDto.cs",
@@ -283,7 +292,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "Account.cs",
               "DocumentMoniker": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.Domain\\Entities\\Account.cs",
               "RelativeDocumentMoniker": "MiniBankingSystem.Domain\\Entities\\Account.cs",
@@ -295,7 +304,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "AccountsController.cs",
               "DocumentMoniker": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.WebApi\\Controllers\\AccountsController.cs",
               "RelativeDocumentMoniker": "MiniBankingSystem.WebApi\\Controllers\\AccountsController.cs",
@@ -307,7 +316,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "AuthController.cs",
               "DocumentMoniker": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.WebApi\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "MiniBankingSystem.WebApi\\Controllers\\AuthController.cs",
@@ -319,7 +328,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "JwtTokenService.cs",
               "DocumentMoniker": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.Infrastructure\\Identity\\JwtTokenService.cs",
               "RelativeDocumentMoniker": "MiniBankingSystem.Infrastructure\\Identity\\JwtTokenService.cs",
@@ -331,7 +340,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "IAccountRepository.cs",
               "DocumentMoniker": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.Domain\\Interfaces\\IAccountRepository.cs",
               "RelativeDocumentMoniker": "MiniBankingSystem.Domain\\Interfaces\\IAccountRepository.cs",
@@ -343,7 +352,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.WebApi\\Program.cs",
               "RelativeDocumentMoniker": "MiniBankingSystem.WebApi\\Program.cs",
@@ -355,7 +364,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "RegisterDto.cs",
               "DocumentMoniker": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.WebApi\\Models\\RegisterDto.cs",
               "RelativeDocumentMoniker": "MiniBankingSystem.WebApi\\Models\\RegisterDto.cs",
@@ -391,18 +400,6 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.WebApi\\appsettings.json",
-              "RelativeDocumentMoniker": "MiniBankingSystem.WebApi\\appsettings.json",
-              "ToolTip": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.WebApi\\appsettings.json",
-              "RelativeToolTip": "MiniBankingSystem.WebApi\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-01-30T13:06:10.146Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 18,
               "Title": "MiniBankingSystem.WebApi.csproj",
               "DocumentMoniker": "D:\\MyPortifolo\\MiniBankingSystem\\MiniBankingSystem.WebApi\\MiniBankingSystem.WebApi.csproj",
@@ -411,8 +408,7 @@
               "RelativeToolTip": "MiniBankingSystem.WebApi\\MiniBankingSystem.WebApi.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-01-30T12:40:09.224Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T12:40:09.224Z"
             },
             {
               "$type": "Document",
@@ -592,8 +588,7 @@
               "RelativeToolTip": "MiniBankingSystem.Infrastructure\\MiniBankingSystem.Infrastructure.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-01-30T12:39:52.017Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T12:39:52.017Z"
             },
             {
               "$type": "Document",
@@ -701,8 +696,7 @@
               "RelativeToolTip": "MiniBankingSystem.Domain\\MiniBankingSystem.Domain.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-01-30T13:22:34.22Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-30T13:22:34.22Z"
             },
             {
               "$type": "Document",
