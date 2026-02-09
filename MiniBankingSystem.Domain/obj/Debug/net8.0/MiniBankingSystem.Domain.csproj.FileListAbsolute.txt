@@ -1,0 +1,12 @@
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Domain\bin\Debug\net8.0\MiniBankingSystem.Domain.deps.json
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Domain\bin\Debug\net8.0\MiniBankingSystem.Domain.dll
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Domain\bin\Debug\net8.0\MiniBankingSystem.Domain.pdb
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Domain\obj\Debug\net8.0\MiniBankingSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Domain\obj\Debug\net8.0\MiniBankingSystem.Domain.AssemblyInfoInputs.cache
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Domain\obj\Debug\net8.0\MiniBankingSystem.Domain.AssemblyInfo.cs
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Domain\obj\Debug\net8.0\MiniBankingSystem.Domain.csproj.CoreCompileInputs.cache
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Domain\obj\Debug\net8.0\MiniBankingSystem.Domain.dll
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Domain\obj\Debug\net8.0\refint\MiniBankingSystem.Domain.dll
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Domain\obj\Debug\net8.0\MiniBankingSystem.Domain.pdb
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Domain\obj\Debug\net8.0\ref\MiniBankingSystem.Domain.dll
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Domain\obj\Debug\net8.0\MiniBankingSystem.Domain.csproj.AssemblyReference.cache

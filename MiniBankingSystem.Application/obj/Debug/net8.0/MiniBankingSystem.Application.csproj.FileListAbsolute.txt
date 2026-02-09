@@ -1,0 +1,15 @@
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Application\bin\Debug\net8.0\MiniBankingSystem.Application.deps.json
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Application\bin\Debug\net8.0\MiniBankingSystem.Application.dll
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Application\bin\Debug\net8.0\MiniBankingSystem.Application.pdb
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Application\bin\Debug\net8.0\MiniBankingSystem.Domain.dll
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Application\bin\Debug\net8.0\MiniBankingSystem.Domain.pdb
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Application\obj\Debug\net8.0\MiniBankingSystem.Application.csproj.AssemblyReference.cache
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Application\obj\Debug\net8.0\MiniBankingSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Application\obj\Debug\net8.0\MiniBankingSystem.Application.AssemblyInfoInputs.cache
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Application\obj\Debug\net8.0\MiniBankingSystem.Application.AssemblyInfo.cs
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Application\obj\Debug\net8.0\MiniBankingSystem.Application.csproj.CoreCompileInputs.cache
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Application\obj\Debug\net8.0\MiniBank.06ACFF45.Up2Date
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Application\obj\Debug\net8.0\MiniBankingSystem.Application.dll
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Application\obj\Debug\net8.0\refint\MiniBankingSystem.Application.dll
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Application\obj\Debug\net8.0\MiniBankingSystem.Application.pdb
+D:\MyPortifolo\MiniBankingSystem\MiniBankingSystem.Application\obj\Debug\net8.0\ref\MiniBankingSystem.Application.dll

@@ -1,0 +1,124 @@
+[
+  {
+    "ContainingType": "MiniBankingSystem.WebApi.Controllers.AccountsController",
+    "Method": "GetBalance",
+    "RelativePath": "api/Accounts/balance/{accountNumber}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "accountNumber",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MiniBankingSystem.WebApi.Controllers.AccountsController",
+    "Method": "Deposit",
+    "RelativePath": "api/Accounts/deposit",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "MiniBankingSystem.Application.Accounts.Commands.Deposit.DepositCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MiniBankingSystem.WebApi.Controllers.AccountsController",
+    "Method": "Open",
+    "RelativePath": "api/Accounts/open",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "MiniBankingSystem.Application.Accounts.Commands.OpenAccount.OpenAccountCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MiniBankingSystem.WebApi.Controllers.AccountsController",
+    "Method": "GetStatement",
+    "RelativePath": "api/Accounts/statement/{accountNumber}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "accountNumber",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MiniBankingSystem.WebApi.Controllers.AccountsController",
+    "Method": "Transfer",
+    "RelativePath": "api/Accounts/transfer",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "MiniBankingSystem.Application.Accounts.Commands.Transfer.TransferCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MiniBankingSystem.WebApi.Controllers.AccountsController",
+    "Method": "Withdraw",
+    "RelativePath": "api/Accounts/withdraw",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "MiniBankingSystem.Application.Accounts.Commands.Withdraw.WithdrawCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MiniBankingSystem.WebApi.Controllers.CustomersController",
+    "Method": "Create",
+    "RelativePath": "api/Customers/CreateCustomer",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "MiniBankingSystem.Application.Customers.Commands.CreateCustomer.CreateCustomerCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MiniBankingSystem.WebApi.Controllers.CustomersController",
+    "Method": "GetAll",
+    "RelativePath": "api/Customers/GetAllCustomers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
